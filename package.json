@@ -1,0 +1,13 @@
+{
+  "name": "matam.tv",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "node local.mjs",
+    "test": "node --test tests/state.test.mjs tests/ptz.test.mjs tests/livecraft-check.test.mjs tests/identity.test.mjs",
+    "deploy": "wrangler deploy",
+    "local": "node local.mjs"
+  },
+  "description": "شاشة مأتم موحدة: عرض قاعة، قالب بث، مركز تحكم، أدعية، وكاميرات PTZ — هوية قابلة للضبط من مكان واحد",
+  "license": "MIT"
+}

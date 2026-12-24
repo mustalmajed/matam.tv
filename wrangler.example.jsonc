@@ -1,0 +1,28 @@
+{
+  // انسخ هذا الملف إلى wrangler.jsonc وعدّل القيم لنسختك.
+  // wrangler.jsonc مستثنى من Git حتى لا تتسرب معلومات نسختك الحية.
+  "name": "matam-tv",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "tv.example.org", "custom_domain": true }
+  ],
+  // هوية افتراضية لنسختك المنشورة (تقدر تبدلها لاحقًا من مركز التحكم،
+  // تبويب «الهوية والمظهر»، بدون إعادة نشر). احذف القسم كله لو ما تحتاجه.
+  "vars": {
+    "IDENTITY_NAME": "مأتم تجريبي",
+    "IDENTITY_LOGO_URL": "",
+    "IDENTITY_WEBSITE": "example.org",
+    "IDENTITY_INSTAGRAM": "example",
+    "IDENTITY_SLOGAN": "",
+    "IDENTITY_DONATE_URL": "",
+    "IDENTITY_CALENDAR_URL": "",
+    "FEED_URL": ""
+  },
+  "d1_databases": [
+    { "binding": "SCREEN_DB", "database_name": "matam-tv", "database_id": "<معرف قاعدة D1 عندك>" }
+  ],
+  "r2_buckets": [
+    { "binding": "SCREEN_MEDIA", "bucket_name": "matam-tv-media" }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+assets/
+tools/ptz-bridge.config.json
+local.config.json
+data/
+wrangler.jsonc
+.dev.vars

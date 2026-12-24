@@ -1,0 +1,1 @@
+{"port": 8092, "pin": "", "cameras": [{"name": "كاميرا 1", "ip": "192.168.1.101", "port": 52381, "protocol": "visca-ip"}, {"name": "كاميرا 2", "ip": "192.168.1.102", "port": 52381, "protocol": "visca-ip"}]}
